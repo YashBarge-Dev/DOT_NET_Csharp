@@ -1,0 +1,7 @@
+C:\Users\CDAC\Desktop\CODEBYYASH\assignment\Day 2 assginment\Action_Delegate\bin\Debug\Action_Delegate.exe.config
+C:\Users\CDAC\Desktop\CODEBYYASH\assignment\Day 2 assginment\Action_Delegate\bin\Debug\Action_Delegate.exe
+C:\Users\CDAC\Desktop\CODEBYYASH\assignment\Day 2 assginment\Action_Delegate\bin\Debug\Action_Delegate.pdb
+C:\Users\CDAC\Desktop\CODEBYYASH\assignment\Day 2 assginment\Action_Delegate\obj\Debug\Action_Delegate.csproj.AssemblyReference.cache
+C:\Users\CDAC\Desktop\CODEBYYASH\assignment\Day 2 assginment\Action_Delegate\obj\Debug\Action_Delegate.csproj.CoreCompileInputs.cache
+C:\Users\CDAC\Desktop\CODEBYYASH\assignment\Day 2 assginment\Action_Delegate\obj\Debug\Action_Delegate.exe
+C:\Users\CDAC\Desktop\CODEBYYASH\assignment\Day 2 assginment\Action_Delegate\obj\Debug\Action_Delegate.pdb
