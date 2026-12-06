@@ -1,0 +1,7 @@
+C:\Users\CDAC\Desktop\CODEBYYASH\DAY 1_Sumit\HelloWorld\obj\Debug\HelloWorld.csproj.AssemblyReference.cache
+C:\Users\CDAC\Desktop\CODEBYYASH\DAY 1_Sumit\HelloWorld\obj\Debug\HelloWorld.csproj.CoreCompileInputs.cache
+C:\Users\CDAC\Desktop\CODEBYYASH\DAY 1_Sumit\HelloWorld\bin\Debug\HelloWorld.exe.config
+C:\Users\CDAC\Desktop\CODEBYYASH\DAY 1_Sumit\HelloWorld\bin\Debug\HelloWorld.exe
+C:\Users\CDAC\Desktop\CODEBYYASH\DAY 1_Sumit\HelloWorld\bin\Debug\HelloWorld.pdb
+C:\Users\CDAC\Desktop\CODEBYYASH\DAY 1_Sumit\HelloWorld\obj\Debug\HelloWorld.exe
+C:\Users\CDAC\Desktop\CODEBYYASH\DAY 1_Sumit\HelloWorld\obj\Debug\HelloWorld.pdb
