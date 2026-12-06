@@ -1,0 +1,7 @@
+C:\Users\CDAC\Desktop\CODEBYYASH\assignment\Day 2 assginment\Collection_Examples\bin\Debug\Collection_Examples.exe.config
+C:\Users\CDAC\Desktop\CODEBYYASH\assignment\Day 2 assginment\Collection_Examples\bin\Debug\Collection_Examples.exe
+C:\Users\CDAC\Desktop\CODEBYYASH\assignment\Day 2 assginment\Collection_Examples\bin\Debug\Collection_Examples.pdb
+C:\Users\CDAC\Desktop\CODEBYYASH\assignment\Day 2 assginment\Collection_Examples\obj\Debug\Collection_Examples.csproj.AssemblyReference.cache
+C:\Users\CDAC\Desktop\CODEBYYASH\assignment\Day 2 assginment\Collection_Examples\obj\Debug\Collection_Examples.csproj.CoreCompileInputs.cache
+C:\Users\CDAC\Desktop\CODEBYYASH\assignment\Day 2 assginment\Collection_Examples\obj\Debug\Collection_Examples.exe
+C:\Users\CDAC\Desktop\CODEBYYASH\assignment\Day 2 assginment\Collection_Examples\obj\Debug\Collection_Examples.pdb
